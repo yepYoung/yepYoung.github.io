@@ -42,6 +42,13 @@ export const siteData = {
         tags: ["B.Eng.", "Foundations", "Leadership"],
       },
     ],
+    visiting: {
+      period: "目前",
+      title: "访问研究 · 具身智能",
+      place: "悉尼大学 · 悉尼 · 澳大利亚",
+      description: "在 <a class=\"text-link\" href=\"https://profiles.sydney.edu.au/liyi.zhou\" target=\"_blank\" rel=\"noreferrer\">Liyi Zhou 博士</a>指导下，开展具身智能（Embodied AI）方向研究。",
+      tags: ["Visiting", "Embodied AI"],
+    },
     news: [
       {
         date: "即将发布",
@@ -185,6 +192,13 @@ export const siteData = {
         tags: ["B.Eng.", "Foundations", "Leadership"],
       },
     ],
+    visiting: {
+      period: "Current",
+      title: "Visiting Research · Embodied AI",
+      place: "The University of Sydney · Sydney · Australia",
+      description: "Conducting research in Embodied AI under the supervision of <a class=\"text-link\" href=\"https://profiles.sydney.edu.au/liyi.zhou\" target=\"_blank\" rel=\"noreferrer\">Dr. Liyi Zhou</a>.",
+      tags: ["Visiting", "Embodied AI"],
+    },
     news: [
       {
         date: "Coming soon",
@@ -291,6 +305,7 @@ export const interfaceText = {
   zh: {
     navAbout: "关于",
     navExperience: "教育",
+    navVisiting: "访学",
     navNews: "动态",
     navWork: "论文",
     navProjects: "项目",
@@ -302,6 +317,7 @@ export const interfaceText = {
     scroll: "向下浏览",
     aboutLabel: "关于我",
     experienceLabel: "教育经历",
+    visitingLabel: "访学",
     newsLabel: "动态",
     experienceTitle: "从计算机科学到智能软件工程",
     experienceHint: "目前在南京大学软件学院攻读博士学位。",
@@ -322,6 +338,7 @@ export const interfaceText = {
   en: {
     navAbout: "About",
     navExperience: "Education",
+    navVisiting: "Visiting",
     navNews: "News",
     navWork: "Publication",
     navProjects: "Projects",
@@ -333,6 +350,7 @@ export const interfaceText = {
     scroll: "Scroll to explore",
     aboutLabel: "About me",
     experienceLabel: "Education",
+    visitingLabel: "Visiting",
     newsLabel: "News",
     experienceTitle: "From computer science to intelligent software engineering",
     experienceHint: "Currently pursuing a Ph.D. at the Software Institute of Nanjing University.",

@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20260613-cn-final-6";
+import { interfaceText, siteData } from "./Site_Data.js?v=20260827-visiting";
 
 let language = "en";
 
@@ -80,6 +80,21 @@ const render = () => {
         </article>`,
     )
     .join("");
+
+  const visitingElement = document.querySelector("[data-visiting]");
+  if (visitingElement) {
+    const item = data.visiting;
+    visitingElement.innerHTML = `
+      <article class="timeline-item visiting-card reveal">
+        <p class="timeline-period">${item.period}</p>
+        <div class="timeline-main">
+          <h3>${item.title}</h3>
+          <p class="timeline-place">${item.place}</p>
+          <p>${item.description}</p>
+        </div>
+        <div class="tag-list">${item.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>
+      </article>`;
+  }
 
   const newsElement = document.querySelector("[data-news-list]");
   if (newsElement) {

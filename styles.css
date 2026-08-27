@@ -108,7 +108,7 @@ button { font: inherit; }
 .fact strong { font-size: clamp(38px, 4vw, 62px); letter-spacing: -.05em; }
 .fact span { color: var(--muted); font-size: 13px; }
 
-.timeline-section { padding-top: 90px; }
+.timeline-section, .visiting-section { padding-top: 90px; }
 .section-heading { display: grid; grid-template-columns: 1fr 280px; gap: 60px; align-items: end; margin-bottom: 70px; }
 .compact-heading { display: block; margin-bottom: 34px; }
 .section-heading h2 { margin: 0; font-size: clamp(52px, 7vw, 104px); line-height: .92; letter-spacing: -.065em; }
@@ -119,6 +119,7 @@ button { font: inherit; }
 .timeline-period, .timeline-place { color: var(--muted); font-size: 13px; }
 .timeline-main h3 { margin: 0 0 8px; font-size: clamp(25px, 2.5vw, 38px); letter-spacing: -.04em; }
 .timeline-main > p:last-child { max-width: 680px; margin-top: 20px; color: var(--muted); line-height: 1.7; }
+.timeline-main .text-link { color: var(--ink); font-weight: 760; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .tag-list { display: flex; flex-wrap: wrap; align-content: start; gap: 8px; }
 .tag-list span { padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; }
 
