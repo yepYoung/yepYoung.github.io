@@ -122,6 +122,8 @@ button { font: inherit; }
 .timeline-main .text-link { color: var(--ink); font-weight: 760; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .tag-list { display: flex; flex-wrap: wrap; align-content: start; gap: 8px; }
 .tag-list span { padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; }
+.tag-list .school-logo-tag { display: inline-grid; width: 34px; height: 34px; padding: 6px; place-items: center; }
+.school-logo-tag img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 .news-section { padding-top: 90px; }
 .news-timeline { position: relative; display: grid; gap: 0; padding-left: 16px; border-left: 1px solid var(--line); }

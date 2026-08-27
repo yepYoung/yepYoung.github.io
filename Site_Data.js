@@ -25,6 +25,7 @@ export const siteData = {
         title: "软件工程 · 博士生",
         place: "南京大学软件学院 LipLab · 南京 · 中国",
         description: "研究智能软件工程与自主协作智能体。<br>导师：骆斌教授、李传艺助理教授。",
+        logo: { src: "./assets/Nanjing_University_Logo.png", alt: "南京大学校徽" },
         tags: ["Ph.D.", "Intelligent SE", "Cowork Agents"],
       },
       {
@@ -32,6 +33,7 @@ export const siteData = {
         title: "软件工程 · 硕士",
         place: "南京大学软件学院 LipLab · 南京 · 中国",
         description: "围绕自动程序修复、基于大模型的补丁生成和技术债检测开展研究。<br>导师：葛季栋教授。",
+        logo: { src: "./assets/Nanjing_University_Logo.png", alt: "南京大学校徽" },
         tags: ["M.Eng.", "APR", "LLM4Code"],
       },
       {
@@ -39,6 +41,7 @@ export const siteData = {
         title: "计算机科学与技术 · 学士",
         place: "江南大学人工智能与计算机学院 · 无锡 · 中国",
         description: "建立计算机科学、软件开发和人工智能基础；主持省级优秀大学生创新项目，基于大数据技术和推荐算法匹配赞助企业与公益组织。",
+        logo: { src: "./assets/Jiangnan_University_Logo.png", alt: "江南大学校徽" },
         tags: ["B.Eng.", "Foundations", "Leadership"],
       },
     ],
@@ -47,6 +50,7 @@ export const siteData = {
       title: "访问研究 · 具身智能",
       place: "悉尼大学 · 悉尼 · 澳大利亚",
       description: "在 <a class=\"text-link\" href=\"https://profiles.sydney.edu.au/liyi.zhou\" target=\"_blank\" rel=\"noreferrer\">Liyi Zhou 博士</a>指导下，开展具身智能（Embodied AI）方向研究。",
+      logo: { src: "./assets/Sydney_University_Logo.png", alt: "悉尼大学校徽" },
       tags: ["Visiting", "Embodied AI"],
     },
     news: [
@@ -175,6 +179,7 @@ export const siteData = {
         title: "Ph.D. Candidate - Software Engineering",
         place: "Liplab, Software Institute, Nanjing University · Nanjing · China",
         description: "Researching intelligent software engineering and autonomous cowork agents...<br>Advisors: Prof. Bin Luo and Assistant Prof. Chuanyi Li.",
+        logo: { src: "./assets/Nanjing_University_Logo.png", alt: "Nanjing University crest" },
         tags: ["Ph.D.", "Intelligent SE", "Cowork Agents"],
       },
       {
@@ -182,6 +187,7 @@ export const siteData = {
         title: "M.Eng. - Software Engineering",
         place: "Liplab, Software Institute, Nanjing University · Nanjing · China",
         description: "Worked on automated program repair, LLM-based patch generation, and detection of technical debt. Advisor: Prof. Jidong Ge.",
+        logo: { src: "./assets/Nanjing_University_Logo.png", alt: "Nanjing University crest" },
         tags: ["M.Eng.", "APR", "LLM4Code"],
       },
       {
@@ -189,6 +195,7 @@ export const siteData = {
         title: "B.Eng. - Computer Science and Technology",
         place: "Institute of Artificial Intelligence and Computer Science, Jiangnan University · Wuxi · China",
         description: "Built foundations in computer science, software development, and AI; led an outstanding provincial innovation project that matched sponsoring companies with non-profit organizations using big data technology and recommendation algorithms.",
+        logo: { src: "./assets/Jiangnan_University_Logo.png", alt: "Jiangnan University crest" },
         tags: ["B.Eng.", "Foundations", "Leadership"],
       },
     ],
@@ -197,6 +204,7 @@ export const siteData = {
       title: "Visiting Research · Embodied AI",
       place: "The University of Sydney · Sydney · Australia",
       description: "Conducting research in Embodied AI under the supervision of <a class=\"text-link\" href=\"https://profiles.sydney.edu.au/liyi.zhou\" target=\"_blank\" rel=\"noreferrer\">Dr. Liyi Zhou</a>.",
+      logo: { src: "./assets/Sydney_University_Logo.png", alt: "The University of Sydney crest" },
       tags: ["Visiting", "Embodied AI"],
     },
     news: [

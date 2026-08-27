@@ -1,8 +1,14 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20260827-visiting";
+import { interfaceText, siteData } from "./Site_Data.js?v=20260827-school-logos";
 
 let language = "en";
 
 const emphasizeAuthor = (authors) => authors.replaceAll("Yaopeng Yang", "<strong>Yaopeng Yang</strong>");
+const renderTags = (item) => {
+  const logoTag = item.logo
+    ? `<span class="school-logo-tag" title="${item.logo.alt}"><img src="${item.logo.src}" alt="${item.logo.alt}" /></span>`
+    : "";
+  return `${logoTag}${item.tags.map((tag) => `<span>${tag}</span>`).join("")}`;
+};
 const heroBio = {
   zh: `我是 <strong>Yao-Peng Yang（杨耀鹏）</strong>。<br><br>
             我目前是南京大学软件学院<strong>软件工程方向的一年级博士生</strong>，导师为 <a class="text-link" href="https://software.nju.edu.cn/luobin/" target="_blank" rel="noreferrer">骆斌教授</a>。我于 2025 年在南京大学获得硕士学位，于 2022 年在江南大学获得计算机科学与技术学士学位。我的研究兴趣集中在面向软件工程的人工智能技术，尤其是 AI for Coding、软件工程大模型、程序修复、仓库级推理和自主编码智能体。<br><br>
@@ -76,7 +82,7 @@ const render = () => {
             <p class="timeline-place">${item.place}</p>
             <p>${item.description}</p>
           </div>
-          <div class="tag-list">${item.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>
+          <div class="tag-list">${renderTags(item)}</div>
         </article>`,
     )
     .join("");
@@ -92,7 +98,7 @@ const render = () => {
           <p class="timeline-place">${item.place}</p>
           <p>${item.description}</p>
         </div>
-        <div class="tag-list">${item.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>
+        <div class="tag-list">${renderTags(item)}</div>
       </article>`;
   }
 
