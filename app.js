@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20260827-school-logos";
+import { interfaceText, siteData } from "./Site_Data.js?v=20260827-innovation";
 
 let language = "en";
 

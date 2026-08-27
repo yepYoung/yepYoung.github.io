@@ -42,7 +42,7 @@ export const siteData = {
         place: "江南大学人工智能与计算机学院 · 无锡 · 中国",
         description: "建立计算机科学、软件开发和人工智能基础；主持省级优秀大学生创新项目，基于大数据技术和推荐算法匹配赞助企业与公益组织。",
         logo: { src: "./assets/Jiangnan_University_Logo.png", alt: "江南大学校徽" },
-        tags: ["B.Eng.", "Foundations", "Leadership"],
+        tags: ["B.Eng.", "Foundations", "Innovation"],
       },
     ],
     visiting: {
@@ -196,7 +196,7 @@ export const siteData = {
         place: "Institute of Artificial Intelligence and Computer Science, Jiangnan University · Wuxi · China",
         description: "Built foundations in computer science, software development, and AI; led an outstanding provincial innovation project that matched sponsoring companies with non-profit organizations using big data technology and recommendation algorithms.",
         logo: { src: "./assets/Jiangnan_University_Logo.png", alt: "Jiangnan University crest" },
-        tags: ["B.Eng.", "Foundations", "Leadership"],
+        tags: ["B.Eng.", "Foundations", "Innovation"],
       },
     ],
     visiting: {
