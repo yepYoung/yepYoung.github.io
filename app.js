@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20260827-innovation";
+import { interfaceText, siteData } from "./Site_Data.js?v=20260828-open-source-contribution";
 
 let language = "en";
 
