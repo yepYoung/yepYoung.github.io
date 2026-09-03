@@ -11,11 +11,11 @@ const renderTags = (item) => {
 };
 const heroBio = {
   zh: `我是 <strong>Yao-Peng Yang（杨耀鹏）</strong>。<br><br>
-            我目前是南京大学软件学院<strong>软件工程方向的一年级博士生</strong>，导师为 <a class="text-link" href="https://software.nju.edu.cn/luobin/" target="_blank" rel="noreferrer">骆斌教授</a>。我于 2025 年在南京大学获得硕士学位，于 2022 年在江南大学获得计算机科学与技术学士学位。我的研究兴趣集中在面向软件工程的人工智能技术，尤其是 AI for Coding、软件工程大模型、程序修复、仓库级推理和自主编码智能体。<br><br>
+            我目前是南京大学软件学院<strong>软件工程方向的一年级博士生</strong>，导师为 <a class="text-link" href="https://software.nju.edu.cn/luobin/" target="_blank" rel="noreferrer">骆斌教授</a>和<a class="text-link" href="https://software.nju.edu.cn/lcy/20200221/i70096.html" target="_blank" rel="noreferrer">李传艺助理教授</a>。我于 2025 年在南京大学获得硕士学位，于 2022 年在江南大学获得计算机科学与技术学士学位。我的研究兴趣集中在面向软件工程的人工智能技术，尤其是 AI for Coding、软件工程大模型、程序修复、仓库级推理和自主编码智能体。<br><br>
             如果你对我的研究或项目感兴趣，欢迎联系与合作。邮箱：<a class="text-link" href="mailto:602025320022@smail.nju.edu.cn">602025320022@smail.nju.edu.cn</a>`,
   en: `Here is <strong>Yao-Peng Yang (杨耀鹏)</strong>.<br>
             <br>
-            I am currently a <strong>first-year Ph.D. student</strong> specializing in <strong>Software Engineering (SE) at the Software Institute, Nanjing University</strong>. I have the privilege of being advised by Prof. <a class="text-link" href="https://software.nju.edu.cn/luobin/" target="_blank" rel="noreferrer">Bin Luo</a>. I received my master's degree from Nanjing University in 2025 and my bachelor's degree in Computer Science and Technology from Jiangnan University in 2022. My research interests center on artificial intelligence techniques for SE, coding, and computer usage.<br>
+            I am currently a <strong>first-year Ph.D. student</strong> specializing in <strong>Software Engineering (SE) at the Software Institute, Nanjing University</strong>. I have the privilege of being advised by Prof. <a class="text-link" href="https://software.nju.edu.cn/luobin/" target="_blank" rel="noreferrer">Bin Luo</a> and Assistant Prof. <a class="text-link" href="https://software.nju.edu.cn/lcy/20200221/i70096.html" target="_blank" rel="noreferrer">Chuanyi Li</a>. I received my master's degree from Nanjing University in 2025 and my bachelor's degree in Computer Science and Technology from Jiangnan University in 2022. My research interests center on artificial intelligence techniques for SE, coding, and computer usage.<br>
             <br>
             If you are interested in any aspect of my work, I would love to chat and collaborate. Please email me at <a class="text-link" href="mailto:602025320022@smail.nju.edu.cn">602025320022@smail.nju.edu.cn</a>`,
 };
