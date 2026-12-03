@@ -1,5 +1,7 @@
 const wander = {
   title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
+  authors: "Yaopeng Yang, Chuanyi Li<sup>*</sup>, Jun Jin, Zhenxi Gao, Hongli Lin, Bin Luo",
+  affiliations: "State Key Laboratory for Novel Software Technology, Nanjing University, China",
   venue: {
     zh: "AAAI Conference on Artificial Intelligence（AAAI 2027） - CCF-A",
     en: "AAAI Conference on Artificial Intelligence (AAAI 2027) - CCF-A",
@@ -98,6 +100,9 @@ export const siteData = {
       {
         type: "会议论文",
         title: wander.title,
+        authors: wander.authors,
+        authorNote: "* 通讯作者",
+        affiliations: wander.affiliations,
         date: "2027",
         venue: wander.venue.zh,
         summary: "WANDER 从用户的自然操作示范中检索与当前任务相关的操作单元和意图对应的状态变化，帮助 GUI 智能体复用有效步骤，过滤冗余或误导性动作。",
@@ -263,6 +268,9 @@ export const siteData = {
       {
         type: "Conference Paper",
         title: wander.title,
+        authors: wander.authors,
+        authorNote: "* Corresponding author",
+        affiliations: wander.affiliations,
         date: "2027",
         venue: wander.venue.en,
         summary: "WANDER retrieves operation units and intent–state transitions from naturalistic user demonstrations so GUI agents can reuse task-relevant steps and filter out redundant or misleading actions.",
