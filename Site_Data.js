@@ -5,7 +5,7 @@ export const siteData = {
     heroLineOne: "YAO-PENG",
     heroLineTwo: "YANG",
     role: "我是 Yao-Peng Yang（杨耀鹏）。",
-    intro: "我目前是南京大学软件学院软件工程方向的一年级博士生，研究兴趣集中在面向软件工程的人工智能技术，尤其是 AI for Coding、软件工程大模型、程序修复、仓库级推理和自主编码智能体。如果你对我的研究或项目感兴趣，欢迎联系与合作。邮箱：602025320022@smail.nju.edu.cn。",
+    intro: "我目前是南京大学软件学院软件工程方向的二年级博士生，研究兴趣集中在面向软件工程的人工智能技术，尤其是 AI for Coding、软件工程大模型、程序修复、仓库级推理和自主编码智能体。如果你对我的研究或项目感兴趣，欢迎联系与合作。邮箱：602025320022@smail.nju.edu.cn。",
     about:
       "我的研究关注智能软件工程，尤其是 AI for Coding、软件工程大模型、自动程序修复与自主协作智能体。我希望把模型训练、推理和工具使用能力带入真实软件开发流程，让智能系统能够理解代码库、定位缺陷、生成可靠修复，并与人协作完成更长程的任务。",
     focus: [
@@ -55,11 +55,11 @@ export const siteData = {
     },
     news: [
       {
-        date: "即将发布",
-        tag: "预印本",
+        date: "2026.12",
+        tag: "AAAI 已录用",
         title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
-        summary: "WANDER 即将在 arXiv 发布，并计划投稿 AAAI。它面向 GUI Agent 的一个核心矛盾：真实用户操作轨迹包含宝贵的过程经验，却常常伴随冗余、混乱甚至误导性的动作。WANDER 基于操作单元和“意图-状态转移”的双重检索，从自然操作示范中检索并复用与任务相关的人类经验，弥补模型在特定操作中的知识和推理不足，同时削弱无效动作与噪声对智能体决策的负面影响。",
-        linkLabel: "arXiv 即将发布",
+        summary: "WANDER 面向 GUI Agent 的一个核心矛盾：真实用户操作轨迹包含宝贵的过程经验，却常常伴随冗余、混乱甚至误导性的动作。WANDER 基于操作单元和“意图-状态转移”的双重检索，从自然操作示范中检索并复用与任务相关的人类经验，弥补模型在特定操作中的知识和推理不足，同时削弱无效动作与噪声对智能体决策的负面影响。",
+        linkLabel: "",
         link: "",
         accent: "#ff7a2f",
       },
@@ -159,7 +159,7 @@ export const siteData = {
     heroLineOne: "YAO-PENG",
     heroLineTwo: "YANG",
     role: "Here is Yao-Peng Yang (杨耀鹏).",
-    intro: "I am currently a first-year Ph.D. student in Software Engineering at the Software Institute, Nanjing University. I received my master's degree from Nanjing University in 2025 and my bachelor's degree in Computer Science and Technology from Jiangnan University in 2022. My research interests center on artificial intelligence techniques for software engineering, especially AI for coding, LLMs for software engineering, program repair, repository-level reasoning, and autonomous coding agents. If you are interested in any aspect of my work, I would love to chat and collaborate. Please email me at 602025320022@smail.nju.edu.cn.",
+    intro: "I am currently a second-year Ph.D. student in Software Engineering at the Software Institute, Nanjing University. I received my master's degree from Nanjing University in 2025 and my bachelor's degree in Computer Science and Technology from Jiangnan University in 2022. My research interests center on artificial intelligence techniques for software engineering, especially AI for coding, LLMs for software engineering, program repair, repository-level reasoning, and autonomous coding agents. If you are interested in any aspect of my work, I would love to chat and collaborate. Please email me at 602025320022@smail.nju.edu.cn.",
     about:
       "My research centers on intelligent software engineering, particularly LLMs for coding, automated program repair, and autonomous cowork agents. I bring model training, inference, and tool use into real development workflows, aiming for systems that can understand repositories, locate defects, produce dependable repairs, and collaborate with people on long-horizon tasks.",
     focus: [
@@ -209,11 +209,11 @@ export const siteData = {
     },
     news: [
       {
-        date: "Coming soon",
-        tag: "Preprint",
+        date: "Dec 2026",
+        tag: "Accepted to AAAI",
         title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
-        summary: "WANDER will be released on arXiv soon, with a planned AAAI submission. It addresses a core tension in GUI agents: human demonstrations contain valuable procedural experience, but real user traces are often noisy, redundant, and even misleading. WANDER uses dual retrieval over operation units and intent-state transitions to recover task-relevant human experience, compensating for the agent's missing knowledge and reasoning while filtering out confusing or ineffective actions.",
-        linkLabel: "arXiv coming soon",
+        summary: "WANDER addresses a core tension in GUI agents: human demonstrations contain valuable procedural experience, but real user traces are often noisy, redundant, and even misleading. WANDER uses dual retrieval over operation units and intent-state transitions to recover task-relevant human experience, compensating for the agent's missing knowledge and reasoning while filtering out confusing or ineffective actions.",
+        linkLabel: "",
         link: "",
         accent: "#ff7a2f",
       },
