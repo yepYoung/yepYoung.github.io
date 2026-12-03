@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20261203-wander";
+import { interfaceText, siteData } from "./Site_Data.js?v=20261203-aaai2027";
 
 let language = "en";
 

@@ -56,7 +56,7 @@ export const siteData = {
     news: [
       {
         date: "2026.12",
-        tag: "AAAI 已录用",
+        tag: "AAAI 2027 已录用",
         title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
         summary: "WANDER 面向 GUI Agent 的一个核心矛盾：真实用户操作轨迹包含宝贵的过程经验，却常常伴随冗余、混乱甚至误导性的动作。WANDER 基于操作单元和“意图-状态转移”的双重检索，从自然操作示范中检索并复用与任务相关的人类经验，弥补模型在特定操作中的知识和推理不足，同时削弱无效动作与噪声对智能体决策的负面影响。",
         linkLabel: "",
@@ -210,7 +210,7 @@ export const siteData = {
     news: [
       {
         date: "Dec 2026",
-        tag: "Accepted to AAAI",
+        tag: "Accepted to AAAI 2027",
         title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
         summary: "WANDER addresses a core tension in GUI agents: human demonstrations contain valuable procedural experience, but real user traces are often noisy, redundant, and even misleading. WANDER uses dual retrieval over operation units and intent-state transitions to recover task-relevant human experience, compensating for the agent's missing knowledge and reasoning while filtering out confusing or ineffective actions.",
         linkLabel: "",
