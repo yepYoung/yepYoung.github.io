@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20261203-aaai2027";
+import { interfaceText, siteData } from "./Site_Data.js?v=20261203-ccf";
 
 let language = "en";
 
@@ -113,6 +113,7 @@ const render = () => {
             <div class="news-copy">
               <div class="news-tag">${item.tag}</div>
               <h3>${item.title}</h3>
+              ${item.venue ? `<p class="publication-venue">${item.venue}</p>` : ""}
               <p>${item.summary}</p>
               ${item.link ? `<a class="news-link" href="${item.link}" target="_blank" rel="noreferrer">${item.linkLabel || text.openWork} ↗</a>` : ""}
             </div>
