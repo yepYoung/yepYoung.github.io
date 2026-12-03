@@ -6,7 +6,7 @@ const wander = {
     zh: "AAAI Conference on Artificial Intelligence（AAAI 2027） - CCF-A",
     en: "AAAI Conference on Artificial Intelligence (AAAI 2027) - CCF-A",
   },
-  accent: "#ff7a2f",
+  accent: "#ff5c35",
 };
 
 export const siteData = {
@@ -117,7 +117,7 @@ export const siteData = {
         affiliations: "南京大学计算机软件新技术全国重点实验室，中国；中国移动，中国",
         summary: "系统梳理 124 项自动程序修复研究，从大模型使用方式和 APR 领域信息利用两个视角分析补丁生成，覆盖任务形式、技术路线、推理策略、输入构造、仓库级修复与推理时扩展。",
         link: "https://dl.acm.org/doi/10.1145/3764584",
-        accent: "#ff5c35",
+        accent: "#2e6cff",
       },
       {
         type: "期刊论文",
@@ -285,7 +285,7 @@ export const siteData = {
         affiliations: "State Key Laboratory for Novel Software Technology, Nanjing University, China; China Mobile, China",
         summary: "A survey of 124 APR studies from two perspectives: how LLMs are used and how APR-specific information is incorporated, covering task formulation, techniques, inference strategies, inputs, repository-level repair, and inference-time scaling.",
         link: "https://dl.acm.org/doi/10.1145/3764584",
-        accent: "#ff5c35",
+        accent: "#2e6cff",
       },
       {
         type: "JOURNAL ARTICLE",

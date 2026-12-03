@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20261203-wander-authors";
+import { interfaceText, siteData } from "./Site_Data.js?v=20261203-paper-colors";
 
 let language = "en";
 
