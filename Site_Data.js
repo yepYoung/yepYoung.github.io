@@ -1,3 +1,12 @@
+const wander = {
+  title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
+  venue: {
+    zh: "AAAI Conference on Artificial Intelligence（AAAI 2027） - CCF-A",
+    en: "AAAI Conference on Artificial Intelligence (AAAI 2027) - CCF-A",
+  },
+  accent: "#ff7a2f",
+};
+
 export const siteData = {
   zh: {
     name: "杨耀鹏",
@@ -57,12 +66,12 @@ export const siteData = {
       {
         date: "2026.12",
         tag: "已录用",
-        venue: "AAAI Conference on Artificial Intelligence（AAAI 2027） - CCF-A",
-        title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
+        venue: wander.venue.zh,
+        title: wander.title,
         summary: "WANDER 面向 GUI Agent 的一个核心矛盾：真实用户操作轨迹包含宝贵的过程经验，却常常伴随冗余、混乱甚至误导性的动作。WANDER 基于操作单元和“意图-状态转移”的双重检索，从自然操作示范中检索并复用与任务相关的人类经验，弥补模型在特定操作中的知识和推理不足，同时削弱无效动作与噪声对智能体决策的负面影响。",
         linkLabel: "",
         link: "",
-        accent: "#ff7a2f",
+        accent: wander.accent,
       },
       {
         date: "2026.06",
@@ -86,6 +95,14 @@ export const siteData = {
       },
     ],
     work: [
+      {
+        type: "会议论文",
+        title: wander.title,
+        date: "2027",
+        venue: wander.venue.zh,
+        summary: "WANDER 从用户的自然操作示范中检索与当前任务相关的操作单元和意图对应的状态变化，帮助 GUI 智能体复用有效步骤，过滤冗余或误导性动作。",
+        accent: wander.accent,
+      },
       {
         type: "期刊论文",
         title: "Patch Generation in APR: A Survey from the Perspectives of Utilizing LLMs and Using APR-Specific Information",
@@ -214,12 +231,12 @@ export const siteData = {
       {
         date: "Dec 2026",
         tag: "Accepted",
-        venue: "AAAI Conference on Artificial Intelligence (AAAI 2027) - CCF-A",
-        title: "WANDER: Bridging Human Workflow and Automation Computer Usage via Naturalistic Demonstrations and Enhanced Retrieval",
+        venue: wander.venue.en,
+        title: wander.title,
         summary: "WANDER addresses a core tension in GUI agents: human demonstrations contain valuable procedural experience, but real user traces are often noisy, redundant, and even misleading. WANDER uses dual retrieval over operation units and intent-state transitions to recover task-relevant human experience, compensating for the agent's missing knowledge and reasoning while filtering out confusing or ineffective actions.",
         linkLabel: "",
         link: "",
-        accent: "#ff7a2f",
+        accent: wander.accent,
       },
       {
         date: "Jun 2026",
@@ -243,6 +260,14 @@ export const siteData = {
       },
     ],
     work: [
+      {
+        type: "Conference Paper",
+        title: wander.title,
+        date: "2027",
+        venue: wander.venue.en,
+        summary: "WANDER retrieves operation units and intent–state transitions from naturalistic user demonstrations so GUI agents can reuse task-relevant steps and filter out redundant or misleading actions.",
+        accent: wander.accent,
+      },
       {
         type: "JOURNAL ARTICLE",
         title: "Patch Generation in APR: A Survey from the Perspectives of Utilizing LLMs and Using APR-Specific Information",

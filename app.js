@@ -1,4 +1,4 @@
-import { interfaceText, siteData } from "./Site_Data.js?v=20261203-ccf";
+import { interfaceText, siteData } from "./Site_Data.js?v=20261203-wander-publication";
 
 let language = "en";
 
@@ -131,8 +131,8 @@ const render = () => {
             <h3>${item.title}</h3>
             <p class="publication-meta">${item.date}</p>
             <p class="publication-venue">${item.venue}</p>
-            <p class="publication-authors"><span>${text.authorLabel}:</span> ${emphasizeAuthor(item.authors)}</p>
-            <p class="publication-affiliations"><span>${text.affiliationLabel}:</span> ${item.affiliations}</p>
+            ${item.authors ? `<p class="publication-authors"><span>${text.authorLabel}:</span> ${emphasizeAuthor(item.authors)}</p>` : ""}
+            ${item.affiliations ? `<p class="publication-affiliations"><span>${text.affiliationLabel}:</span> ${item.affiliations}</p>` : ""}
             <p class="publication-summary">${item.summary}</p>
             ${item.link ? `<a class="publication-link" href="${item.link}" target="_blank" rel="noreferrer">${text.openWork} ↗</a>` : ""}
           </div>
